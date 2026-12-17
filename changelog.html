@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelog — Xpendster</title>
+    <meta name="description" content="Every Xpendster release and what changed in it, newest first.">
+    <link rel="icon" type="image/png" href="assets/icon-512.png">
+    <link rel="apple-touch-icon" href="assets/icon-512.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap">
+            <a class="brand" href="/"><img src="assets/icon-512.png" alt="Xpendster"><b>Xpendster</b></a>
+            <div class="nav-right">
+                <div class="lang" role="group" aria-label="Language">
+                    <button type="button" data-set-lang="en">EN</button>
+                    <button type="button" data-set-lang="sv">SV</button>
+                </div>
+                <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <nav class="menu" id="menu">
+                    <a href="/" data-lang="en">Home</a><a href="/" data-lang="sv">Hem</a>
+                    <a href="https://app.xpendster.com" data-lang="en">Open the web app</a><a href="https://app.xpendster.com" data-lang="sv">Öppna webbappen</a>
+                    <a href="faq.html" data-lang="en">FAQ</a><a href="faq.html" data-lang="sv">Vanliga frågor</a>
+                    <a href="changelog.html" data-lang="en">Changelog</a><a href="changelog.html" data-lang="sv">Ändringslogg</a>
+                    <a href="privacy-policy.html" data-lang="en">Privacy Policy</a><a href="privacy-policy.html" data-lang="sv">Integritetspolicy</a>
+                    <a href="account-deletion.html" data-lang="en">Account Deletion</a><a href="account-deletion.html" data-lang="sv">Radera konto</a>
+                    <div class="sep"></div>
+                    <a href="mailto:support@xpendster.com">support@xpendster.com</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="legal">
+        <div class="wrap">
+            <article class="paper changelog">
+    <h1 data-lang="en">Changelog</h1>
+    <h1 data-lang="sv">Ändringslogg</h1>
+    <p data-lang="en">What changed in each version of Xpendster, newest first.</p>
+    <p data-lang="sv">Vad som ändrats i varje version av Xpendster, nyast först. Ändringsloggen finns bara på engelska.</p>
+    <!-- changelog:start -->
+    <section class="release" id="v1.37.0">
+      <h2>Version 1.37.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Budgets: set the income you expect, for everyone or for one person, with spending limits under it. Each Budget has its own card and page, and warns you when the whole Budget runs over</li>
+        <li>A spending limit for a person counts their share of each expense. One limit per category, and one for Uncategorized</li>
+        <li>Comments on a transaction read like a chat: yours on the right, everyone's picture beside theirs. Tap your own to edit it, and comments typed before saving reach everyone</li>
+        <li>Copy a link to a plan or a transaction and share it with the plan's members</li>
+        <li>Inviting someone: tap Share for the QR code, then pick their role (Administrator, Contributor or Read-only). The sheet closes and shows them as Joined when they join</li>
+        <li>The owner of a plan gets a notification when someone leaves it</li>
+        <li>The owner of a two-person plan can leave it from Home; the other member takes it over</li>
+        <li>A tidier set of menus: one plan menu, a short app menu and Settings, and one template menu on Home and inside the template</li>
+        <li>A template line's ready amount says who set it and when</li>
+        <li>The summary card says who paid in Overview and what everyone's share is in Your finances, and fits a narrow phone</li>
+        <li>In Insights, tapping a person opens their transactions</li>
+        <li>Plans show they are shared on Home without opening them first</li>
+        <li>Custom split can be opened before there is an amount, to tick people first. With only one person in the plan there is no split choice to make</li>
+        <li>Transactions can be dated in the future again, except debt payments</li>
+        <li>The personal, split-equally and custom-split marks in the transaction list are coloured, so they're easier to tell apart</li>
+        <li>On a wide screen, Settings, Backup &amp; export, your account and the archive keep the plans list beside them, and Login, Sign up and invites sit in a centred column</li>
+        <li>On the web: the address bar names the plan instead of a number, the browser's Back asks before throwing away an edited transaction, Enter saves an amount or looks up an invite code, Ctrl+Enter sends a comment, the plans list scrolls to the open plan, and reloading is faster</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Plan members no longer see each other's email address</li>
+        <li>Deleting your account now also removes your profile and picture from our servers</li>
+        <li>Settle debts no longer shows a debt to someone outside the plan, or keeps spinning</li>
+        <li>Someone who joins a plan sees the other members at once, and notifications reach them</li>
+        <li>The last member who isn't the owner leaves a plan instead of deleting it</li>
+        <li>Contributors' transactions get their number, and a transaction's history entry is kept when the editor closes quickly</li>
+        <li>Notifications reach your phone more reliably</li>
+        <li>Invites and the Share Center say &quot;You're offline&quot; instead of waiting when there's no connection</li>
+        <li>Re-sharing a personal transaction makes it shared again, and a hidden one-person split no longer blocks saving</li>
+        <li>After clearing and retyping an amount, an equal split follows the new amount</li>
+        <li>The amount column fits its widest amount, and a zero total shows as 0.00, not -0.00</li>
+        <li>&quot;Who are you?&quot; no longer flashes up after you've picked yourself</li>
+        <li>The keyboard no longer pushes the transaction editor up and leaves a gap above it</li>
+        <li>Syncing does much less work, so plans open and update faster</li>
+        <li>On the web, a big plan no longer freezes the page on its first load, and About no longer shows build details</li>
+        <li>A back swipe closes the page at once, like the back button</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.36.3">
+      <h2>Version 1.36.3</h2>
+      <h3>New</h3>
+      <ul>
+        <li>On a wide screen, every action for selected transactions is right in the bar: Duplicate, Add to template and Select all join Category, Date, Person and Delete</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.36.2">
+      <h2>Version 1.36.2</h2>
+      <h3>New</h3>
+      <ul>
+        <li>When you select transactions on a wider screen, the bar names its actions: Category, Date, Person and Delete</li>
+        <li>Not sure what an icon does? Point at it on the web, or press and hold it on a phone, and it says</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.36.1">
+      <h2>Version 1.36.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>On the web, a category, person or suggested description can be picked from its list with the mouse, not only with Enter</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.36.0">
+      <h2>Version 1.36.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Savings goals: set a target and follow your progress on Home and in Insights. A goal can count everyone or chosen people, its monthly amount adapts to where you stand now, and it remembers when it was first reached</li>
+        <li>Expenses and income can be in another currency. Pick a rate yourself or look one up, and the plan's own currency is used for totals and settling</li>
+        <li>Templates have a new Insert sheet: pick the day, change amounts for this time, or leave a line out</li>
+        <li>A template line has a fixed amount or is left blank to fill in each time. Get amounts ready before the next automatic insert</li>
+        <li>A blank template line can still be split your own way, in %. The amounts follow from what's filled in</li>
+        <li>A blank line that wasn't ready comes in marked &quot;Needs amount&quot;, with an Add amount button, or remove it if it wasn't there this month. The plan list and the transactions list say how many still need one</li>
+        <li>A recurring template says when it next inserts, in the plan list too. Pick that date, and &quot;every 4 months&quot; counts from it</li>
+        <li>Mute notifications for a single plan</li>
+        <li>Signing out removes your account's data from this device. Plans you made while signed out can be kept when you sign in</li>
+        <li>Insights has its own period, remembered per plan, and shows your settle-up payments. Summary always shows the whole plan</li>
+        <li>An Unsettled filter shows what still adds to someone's debt, and &quot;Since last settlement&quot; starts exactly at the settle-up</li>
+        <li>In the plan list, budgets, goals and templates fold away, and a budget or goal bar opens it in Insights</li>
+        <li>Home's menu is split: your account on the avatar, app settings on ⋮</li>
+        <li>The Activity log also records savings goals, template edits, archiving and CSV imports</li>
+        <li>On wide screens, template lines open beside the list, like a plan's transactions</li>
+        <li>Drag to reorder: press and hold a plan, or a budget, goal or template under it, and move it. Hold it at the top or bottom edge to keep scrolling. The order is kept on this device</li>
+        <li>Only a plan's owner can delete it. Everyone else uses Leave plan, and an owner who leaves hands the plan to someone else first</li>
+        <li>Templates without a schedule can get amounts ready too, and the Insert sheet shows the total and how many lines still need an amount</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>A template set to repeat every few weeks or months no longer inserts every week or month</li>
+        <li>Tapping a notification opens the plan it's about</li>
+        <li>An expense that starts as Personal saves without opening its split first</li>
+        <li>New expenses and income need an amount before they save</li>
+        <li>The Activity log no longer calls a transaction &quot;Deleted&quot; when a filter only hides it</li>
+        <li>Insights no longer flashes empty cards while it loads</li>
+        <li>Settle-up payments made before income sharing started count again, so debts already paid no longer show as owed (a copied plan starts income sharing on the day it's copied)</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.35.0">
+      <h2>Version 1.35.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Invite people by name. After you create a plan, or when you add someone, you can send each person their own link, and they join as themselves</li>
+        <li>Each link works once, for 7 days. The person's card shows they're invited, and you can invite them again from it</li>
+        <li>Share Center shows who an invite is for, who sent it and who joined. Past invites stay there for 30 days</li>
+        <li>An invite's QR code opens with any phone's camera</li>
+        <li>A link that has expired, been used or been removed says so, and who to ask for a new one</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Creating a plan no longer sometimes asks you &quot;Who are you in this plan?&quot; straight after</li>
+        <li>Two people can no longer join as the same person</li>
+        <li>Looking up an invite without a connection says so, instead of calling the code expired</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.34.1">
+      <h2>Version 1.34.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Someone who shares &quot;From now&quot; shares what's added next, even just after midnight. Plan settings and the Activity log show the real time they started</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.34.0">
+      <h2>Version 1.34.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Every plan shares now. Plan settings has a default for new expenses (Equally, By share or Personal) and for income (Equally or Personal). Any single one can still be split differently</li>
+        <li>By share: give everyone a fixed %, or work it out from each person's income that period. Expenses split by share follow the plan's shares until they're settled</li>
+        <li>Creating a plan is one sheet, step by step: name and money, who's in it, and how you share. Adding the plan's second person asks how you share, then from when they share</li>
+        <li>Choose from when someone shares: from now, from today, since the last settlement, from a date or from a transaction. Settled debts stay settled, and the plan's own start is the earliest anyone can start</li>
+        <li>The transactions list shows a line where sharing starts or changes</li>
+        <li>With one person there's nothing to split, so the split and sharing settings stay out of the way until someone else joins</li>
+        <li>Settle debts and settled debts show each payment as a sum of the transactions behind it</li>
+        <li>The Activity log filters by the people involved and by a custom date range. The transactions filter has chips and &quot;Since last settlement&quot;</li>
+        <li>The add and edit screen says what's missing instead of greying out the save button</li>
+        <li>On the web, the app fills wide windows</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Inserting a template by hand works when automatic inserts are off</li>
+        <li>An income category in Insights opens its income, not expenses</li>
+        <li>Debt history opens the right payments, even after someone is renamed</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.33.0">
+      <h2>Version 1.33.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Tablets and the web get a wide layout. Your plans sit in a sidebar, the plan's tabs are at the top, cards sit side by side, and the totals and settlement preview are in a side panel</li>
+        <li>Templates, and the budgets you show in the plan list, sit under their plan in the sidebar</li>
+        <li>Editing transactions, Settle debts, settled debts, Budgets, settings, the Activity log and the Share Center all use the extra width</li>
+        <li>&quot;Loading your plans…&quot; and a progress bar while your plans arrive after you sign in</li>
+        <li>Budgets have a pen button for editing, and &quot;Show in plan list&quot; replaces &quot;Show on Home&quot;</li>
+        <li>On the web, the mouse back and forward buttons and trackpad swipes move between screens, and the photo cropper zooms with the scroll wheel</li>
+        <li>The Activity log shows template inserts clearly, and added or deleted transactions show their amount, category and split</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>With the app in English, a transaction of 1,000 or more could ask you to discard changes you never made, and saving it could clear its amount</li>
+        <li>A recurring template no longer adds the same transaction twice when the app opens on two devices</li>
+        <li>Lists such as the Summary always update when someone adds a person or a transaction</li>
+        <li>Settle debts and Debt history keep the same order, and pending payments stay pending when you deselect people</li>
+        <li>Long names and big amounts are no longer cut off</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.32.0">
+      <h2>Version 1.32.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>A new add and edit screen: pick who paid in one tap, the split sits right under the amount, and you see when a template or a settlement is involved</li>
+        <li>Summary and Insights redesigned: totals, a settlement preview and compact person cards; Insights shows patterns with an Expenses | Income switch</li>
+        <li>Photos for people, including people without an account. Choose whether the person linked to you shows your profile photo, a custom one, or none</li>
+        <li>Settled debts show who paid each transaction and one total</li>
+        <li>The Activity log reads as a timeline, with filters and amounts in your plan's format</li>
+        <li>Budgets, the archive, Account settings and the plan's menus have a cleaner, consistent look</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>People in an imported CSV now sync to everyone in the plan</li>
+        <li>Every emoji now shows on the web</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.31.0">
+      <h2>Version 1.31.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Transactions show as a list on phones: who, category, date and how each one is shared. Switch to the table in the ⋮ menu</li>
+        <li>Selecting several transactions is clearer: new screens for moving them to a category, person or date, adding them to a template and deleting them</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Importing a CSV export now keeps custom splits and personal expenses</li>
+        <li>The web app no longer goes blank after being in the background</li>
+        <li>The table fits wide browser windows again</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.30.0">
+      <h2>Version 1.30.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Settle Debts is clearer: switch between Nearest and Separate with one tap and see how many payments the other mode would need</li>
+        <li>Each payment shows who pays whom, and names are no longer cut off on small screens</li>
+        <li>Debt history is now one tidy list of what's paid and what's still pending</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.29.1">
+      <h2>Version 1.29.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Security update for the iPhone app's connection to our servers</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.29.0">
+      <h2>Version 1.29.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>New users now get a fresh welcome screen and a short guide to tracking, splitting and settling up</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.28.0">
+      <h2>Version 1.28.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Invites are now a link: tap it to join the plan in the app, or in your web browser if you don't have the app. The code still works too</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.27.0">
+      <h2>Version 1.27.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Xpendster now works in your web browser too (beta): sign in at app.xpendster.com with the same account and your plans are there</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.26.1">
+      <h2>Version 1.26.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Signing in with Apple no longer replaces your Google profile picture with the person icon</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.26.0">
+      <h2>Version 1.26.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Sign in with Apple now works on Android too, and you can add Apple under Ways to sign in</li>
+        <li>Removing Apple as a way to sign in also removes Xpendster from Sign in with Apple in your Apple ID settings</li>
+        <li>Restoring is simpler: &quot;From a file&quot; now accepts both a backup and a CSV export, and iPhone can import a CSV export as a new plan</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Tapping an invite in Share Center shows its QR code and Share button again</li>
+        <li>Opening an invite to a plan you're already in no longer uses up the invite or asks who you are</li>
+        <li>On Android: accounts that use Sign in with Apple can now be deleted, and Apple is told when you do</li>
+        <li>Profile pictures show the person icon until the photo has loaded</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.25.0">
+      <h2>Version 1.25.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Deleting an invite code now asks you to confirm first, and new invites last 7 days and work once unless you change that</li>
+        <li>The profile menu shows how many plans you have archived</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Fixed newly created plans sometimes disappearing until the app was restarted</li>
+        <li>Fixed joining a deleted plan through an old invite code</li>
+        <li>If you're removed from a shared plan, it now disappears from your device too</li>
+        <li>Commenting on a transaction no longer causes a false sync conflict on another device</li>
+        <li>Fixed a rare crash when opening the app without a connection</li>
+        <li>On iPhone: the number on the app icon stops at 99</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.24.0">
+      <h2>Version 1.24.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>On iPhone: the app icon shows how many new transactions you haven't looked at yet, and the number goes up when new ones arrive while the app is closed</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.23.2">
+      <h2>Version 1.23.2</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>On Android: the app is smaller and better optimized</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.23.1">
+      <h2>Version 1.23.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>On iPhone: joining a shared plan no longer freezes the app</li>
+        <li>The + menu only offers to create a template once you have a plan to put it in</li>
+        <li>On iPhone: About no longer shows a Google Play link</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.23.0">
+      <h2>Version 1.23.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Insights only shows what fits your plan: no income cards in a plan without income, no per-person cards when you're the only person, and a note explains why a card is hidden</li>
+        <li>Tap your profile photo in Account Settings to see it larger</li>
+        <li>A confirmation when you add a way to sign in, verify your email or delete your account</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Long plan names wrap onto a second line instead of running into the amount</li>
+        <li>Plans shared with you load reliably when the app starts</li>
+        <li>Password dialogs are easier to use: they scroll, keep the field you're typing in visible, and tell you as you type if the passwords don't match</li>
+        <li>Removing your email and password no longer leaves you stuck on the email verification screen</li>
+        <li>On iPhone: notifications arrive, profile photos are no longer rotated, and Sign in with Apple is offered when creating an account</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.22.0">
+      <h2>Version 1.22.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Comments now show who wrote them</li>
+        <li>Renaming a category to the name of another one now asks before merging the two</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Shared plans are better protected: joining always takes an invite, and only an owner can make someone else an owner</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.21.1">
+      <h2>Version 1.21.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Duplicating a template now reaches your other devices with all its lines, instead of arriving empty until the app was restarted</li>
+        <li>Deleting a comment now removes it on your other devices too</li>
+        <li>Losing access to a plan no longer moves you out of a different plan you're working in; the notice only shows if you were inside that plan</li>
+        <li>The Add button stays visible above the keyboard, and tapping outside a field closes the keyboard</li>
+        <li>The last row in the plan list is no longer hidden behind the + button</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.21.0">
+      <h2>Version 1.21.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Setting up, cloning or joining a plan now asks &quot;who are you in this plan?&quot; in one consistent way</li>
+        <li>Adding an email and password takes you straight to email verification, and &quot;I've verified&quot; tells you if the address isn't verified yet</li>
+        <li>Your sign-in methods show which email address each one uses</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Invites belong to the right plan: a new plan no longer shows another plan's invite, and new invites appear straight away</li>
+        <li>Pending invites can be deleted again</li>
+        <li>Joining a shared plan can no longer clash with a plan you already have, or hide one of your plans</li>
+        <li>A shared plan you're a member of always shows up on all your devices</li>
+        <li>Sync now resumes when you return to the app, instead of sometimes stopping until the app was restarted</li>
+        <li>A deleted plan no longer comes back after a sync</li>
+        <li>Notifications are shown once, not twice</li>
+        <li>Switching accounts shows nothing from either account until you confirm</li>
+        <li>Nobody can raise their own role in a shared plan</li>
+        <li>If a plan is removed while you're viewing it, you're taken back to Home with a clear message</li>
+        <li>Every hidden password field can now be shown</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.20.1">
+      <h2>Version 1.20.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Settle Debts no longer keeps old, already-settled transactions in the current balance after a partial payment</li>
+        <li>Editing a transaction now keeps its original place in the plan history, so it cannot reappear as new or affect a later settlement</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.20.0">
+      <h2>Version 1.20.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Under-the-hood: most of the app's screens now run on iPhone as well as Android. That is groundwork for the iPhone app - nothing changed in how Xpendster works on Android</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Joining a shared plan no longer loses the data the invitee already had</li>
+        <li>A new template now reaches your other devices straight away, instead of waiting for the next time the app starts</li>
+        <li>Template lines no longer disappear on the device that just created them</li>
+        <li>Deleting a template now sticks, instead of reappearing on the next sync</li>
+        <li>Editing a line no longer leaves a duplicate of it on your other devices</li>
+        <li>Deleting a category no longer brings it back on the next sync</li>
+        <li>Notifications now say who did what and in which plan, and tapping one opens the screen it is about</li>
+        <li>The audit log shows who made each change again, and numbers the lines of a template</li>
+        <li>Restoring a backup keeps the plan's templates, their lines, and its categories</li>
+        <li>Overwriting a shared plan you own is now refused with a clear reason, instead of quietly leaving you with two plans of the same name</li>
+        <li>The restore preview compares against the right plan when two plans share a name</li>
+        <li>An overpayment when settling up now leaves a debt the other way, instead of disappearing</li>
+        <li>Settle Debts explains where an overpayment came from, and counts the same transactions the Summary does</li>
+        <li>Splitting to the last cent now rounds the same way on every device</li>
+        <li>Changes made offline are queued more reliably, and no longer go missing</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.19.0">
+      <h2>Version 1.19.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>New: &quot;Ways to sign in&quot;, under Account Settings. One Xpendster account can now be reached with email and password, Google and Apple together - add or remove them whenever you like, and your plans stay exactly as they are</li>
+        <li>If you can't receive the verification email, you can now drop email sign-in and carry on with Google or Apple instead - as long as one of them is already connected, so you can never be left with no way in</li>
+        <li>The &quot;Verify your email&quot; screen now notices on its own when you've clicked the link, including when you click it on a computer. No need to press &quot;I've verified&quot;</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Signing in as a different account no longer clears the previous account's plans before you confirm it. The warning now comes first, and cancelling really does leave everything untouched</li>
+        <li>Adding a password to a Google or Apple account no longer signs you out afterwards</li>
+        <li>Adding a password works on accounts where no email address was visible - the address is now filled in for you</li>
+        <li>Removing a sign-in method can no longer leave an account with no way to sign in at all</li>
+        <li>Removing Google or Apple now says plainly that signing in with it again will reconnect it</li>
+        <li>Connecting a Google account that already belongs to another Xpendster account now says so, instead of blaming your password</li>
+        <li>Clearer message when Google or Apple sign-in is temporarily blocked after too many attempts</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.18.0">
+      <h2>Version 1.18.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Under-the-hood update: this release is groundwork for the iPhone app - Sign in with Apple, and push notifications. Nothing changed in how Xpendster works on Android</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Signing in with Google is a little quicker - it no longer makes an extra check that could never succeed</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.17.1">
+      <h2>Version 1.17.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Joining a shared plan now shows its transactions and people straight away — before, the plan arrived empty and only filled in after you restarted the app</li>
+        <li>Leaving a shared plan is now clearly separate from deleting it: you leave, everyone else keeps the plan and all of its data, and being invited again brings it all back</li>
+        <li>If you own a shared plan, you're now asked to hand ownership to another member before you can leave it</li>
+        <li>People in a shared plan show correctly — some transactions showed a dash instead of the person who paid</li>
+        <li>Notification switches now actually apply. Turning one off previously had no effect on what you received</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.17.0">
+      <h2>Version 1.17.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Removing a receipt while scanning several at once now asks first, so a whole batch is no longer lost to a stray tap</li>
+        <li>Export now says what each format can be restored from, and spreadsheets can go to Google Drive too</li>
+        <li>Under-the-hood update: this release is largely the groundwork for the iOS app. Nothing changed in how Xpendster works on Android</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Shared plans: a person added on one device could replace a different person on another, quietly re-attaching their transactions to the wrong name. Fixed — and existing plans stop diverging once every device is updated</li>
+        <li>Two plans could overwrite each other on the same device, and a plan could disappear from a device that had it. Both fixed</li>
+        <li>Templates, people and categories now keep trying until they reach your other devices, instead of being left on one device when a save failed</li>
+        <li>Deleting a plan now removes it from the cloud as well as from your device</li>
+        <li>Your profile picture and name now sync both ways between devices, removing a picture works, and accounts no longer say &quot;Member since January 1970&quot;</li>
+        <li>The Budget alerts switch now actually silences budget alerts</li>
+        <li>A plan with no records is dated from when you created it, instead of showing January</li>
+        <li>The unread badge is now correct regardless of when your last sync finished</li>
+        <li>A sign-in that failed for no visible reason now retries by itself, and signing up always sends the verification email</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.16.1">
+      <h2>Version 1.16.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Duplicating a template is now recorded in History, along with every transaction copied into the duplicate</li>
+        <li>Creating a template, and adding transactions to one in bulk, are now recorded too — previously only transactions added one at a time appeared</li>
+        <li>History entries made at the same moment now keep a stable order instead of shuffling between visits</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.16.0">
+      <h2>Version 1.16.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Charts have been rebuilt: pinch to zoom on busy charts, and tap a point to see its exact amount and date</li>
+        <li>The period filter now sits next to the period it filters on Insights and Summary, instead of in the title bar</li>
+        <li>Back now works the way you expect from History, Settle Debts and Budgets — it returns you to where you came from, including the transaction you opened</li>
+        <li>Hiding an insights card asks first, and tells you it can be restored from Customize</li>
+        <li>A slimmer title bar on every screen leaves more room for your data</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Template amounts you edit now stick — some edits reverted to the old amount after restarting the app</li>
+        <li>Deleting a template is now recorded in History, listing the transactions it removed as well as the template itself</li>
+        <li>The &quot;new&quot; badge counts transactions you haven't seen rather than log entries, so the number is right and clears when you leave the plan</li>
+        <li>Busy charts stay readable: fewer crowded labels, rounder axis figures and pie labels that are no longer clipped</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.15.2">
+      <h2>Version 1.15.2</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Under-the-hood update: the whole data and sync layer now runs on shared foundations. Nothing changed in how the app works — this is the groundwork for the iOS app</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Fixed a newly created plan sometimes not reaching your other devices</li>
+        <li>Receipts you delete and profile pictures you replace are now removed from cloud storage instead of being left behind</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.15.1">
+      <h2>Version 1.15.1</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Under-the-hood update: Xpendster now runs on newer foundations. Nothing changed in how the app works — this release is groundwork for what comes next</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.15.0">
+      <h2>Version 1.15.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Settle Debts now explains the two settlement modes: they sit in a labelled section with a one-line summary and an info button, instead of two unlabelled buttons in the title bar</li>
+        <li>Long transactions are easier to build: lines can be collapsed to a one-line summary, and splitting or adding a line jumps straight to it with the Add line button in view</li>
+        <li>Person and Category lists scroll into view when opened, and the arrow now closes them</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Settle Debts no longer lists transactions you have already settled, and a partly settled share shows what is still open</li>
+        <li>Amounts of 1000 or more are read correctly in multi-line transactions — some showed a total of 0 and refused to save</li>
+        <li>Splitting an existing transaction now carries its description across, so the first line isn't marked incomplete</li>
+        <li>Sync no longer reports conflicts for edits you made yourself, or for a change made on another device afterwards</li>
+        <li>The sync indicator now spins until your data has actually loaded, instead of stopping as soon as the connection is confirmed</li>
+        <li>The app logo is sharp on tablets and other lower-density screens</li>
+        <li>Rotating the screen no longer throws you out of Settle Debts, History or Budget</li>
+        <li>A receipt attached to an expense in a settled debt can be viewed but no longer edited, so a settled amount can't change</li>
+        <li>Automatically inserted template transactions are credited to &quot;Automatic&quot; instead of whoever opened the app</li>
+        <li>Joining a shared plan and the Share Center now ask you to sign in, with a way to do it</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.14.3">
+      <h2>Version 1.14.3</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Fixed a device that had fallen behind never catching up — data already downloaded to the device wasn't being read, so a second phone or tablet could stay out of date until its app data was cleared</li>
+        <li>Fixed templates not appearing on another device: a template is now kept in sync even if its first upload didn't go through</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.14.2">
+      <h2>Version 1.14.2</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Fixed transactions not appearing on a second device — signing in on a new phone or tablet showed your plans but none of their transactions until something in the plan happened to change</li>
+        <li>Fixed template transactions not syncing to another device even when the template itself did</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.14.1">
+      <h2>Version 1.14.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Fixed a crash that could occur when a recurring template was due to be added automatically</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.14.0">
+      <h2>Version 1.14.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Transaction details now show where a transaction came from (e.g. a template) in its own clearly labeled section</li>
+        <li>Smoother scrolling in the transactions table</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>The sync status indicator now accurately reflects whether syncing is in progress, instead of occasionally spinning forever</li>
+        <li>Your own newly added transactions no longer show a &quot;new&quot; badge as if someone else added them</li>
+        <li>Many behind-the-scenes reliability improvements to keep your data in sync across devices</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.13.0">
+      <h2>Version 1.13.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Your account menu now shows your plan (Pro or Free) at a glance, with the account settings actions laid out as a cleaner list</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Receipts no longer occasionally disappear after you add them — each photo is saved the moment it's captured so it can't be lost</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.12.0">
+      <h2>Version 1.12.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Early access to cloud receipt sync — back up your receipt photos and share them across your devices and shared plans. Turn it on under Account settings.</li>
+        <li>Receipts now show a clear sync status (synced, uploading, or stored on this device)</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.11.1">
+      <h2>Version 1.11.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Profile picture cropper: portrait photos now stay inside the frame, pinch-to-zoom stays anchored under your fingers, and the popup matches the app's dialog style</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.11.0">
+      <h2>Version 1.11.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Budgets over time — each budget now shows a history chart of past cycles, spending trends, and richer insight cards</li>
+        <li>Per-person budgets — set a limit that counts only specific people, with each budget on its own card</li>
+        <li>A dedicated Budgets screen to add, edit and manage all your budgets in one place</li>
+        <li>Tap a budget's history bar to jump straight to that cycle's transactions</li>
+        <li>Add a custom profile picture — pick a photo, crop it in a circle, or reset to default; the account screen now shows your name and when you joined</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Budget bars on the home screen no longer flash when the app starts</li>
+        <li>Read-only members are no longer wrongly told they were removed from a plan</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.10.2">
+      <h2>Version 1.10.2</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Role-change notifications and history now show friendly role names (e.g. &quot;Read-only&quot;) instead of raw codes</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.10.1">
+      <h2>Version 1.10.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Delete buttons are now a clear red in dark mode instead of looking pinkish</li>
+        <li>Read-only members can no longer move or delete settled debts</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.10.0">
+      <h2>Version 1.10.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Clearer invite screen — see the plan you're joining, your role, and who owns the plan before you accept</li>
+        <li>Share Center refresh — the owner is shown first with a crown, roles have colour-coded badges, and a green dot marks members who are currently online</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>The Share Center no longer flickers when you open it</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.9.0">
+      <h2>Version 1.9.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Template transactions now keep a change history — open it from the editor, and view any entry across your devices</li>
+        <li>Yearly budgets: choose the day they reset, with clearer reset wording</li>
+        <li>Remove an attached receipt with one tap, and the review now shows which fields actually came from the receipt</li>
+        <li>&quot;What's new&quot; can expand to the full changelog</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>The settled-debt summary box is now readable in dark mode</li>
+        <li>A scanned receipt no longer fills a field with a wrong value when no region was detected</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.8.3">
+      <h2>Version 1.8.3</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Leaving a transaction with unsaved changes now asks before discarding them</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.8.2">
+      <h2>Version 1.8.2</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Removed a brief loading flicker when opening a plan</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.8.1">
+      <h2>Version 1.8.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Tapping a budget on the home screen now opens its plan</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.8.0">
+      <h2>Version 1.8.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>More detailed notifications — the plan name, the transaction's description and amount (or the template name and count), plus who made the change</li>
+        <li>Template person icons now show members' profile photos</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Tapping a notification now opens the plan it's about</li>
+        <li>Settling a single debt now notifies the other members</li>
+        <li>Reviewing a saved receipt no longer changes its description</li>
+        <li>The budget name has its own row in Manage Budgets so it isn't cramped</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.7.0">
+      <h2>Version 1.7.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Show budgets on your home screen — choose which budgets appear on each plan card, with their progress, recurrence and reset day</li>
+        <li>Insights overview now shows a clear Total, and folds settled debts into a person's Balance when you filter by them</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Shorter, clearer labels in the plan summary box (My income / My expenses / My balance)</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.6.0">
+      <h2>Version 1.6.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Plan history now travels with your plans — export or back up a plan and its change history comes along, so an imported plan's transactions keep their history</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>The plan history screen is now readable in dark mode</li>
+        <li>Changing filters in the transaction list no longer makes a row flash</li>
+        <li>Backing up twice in the same day now replaces the file instead of creating a duplicate</li>
+        <li>Exporting a plan now shows a clear confirmation instead of red text that looked like an error</li>
+        <li>Clearer, always-visible shortcut for setting the sharing start date to your earliest entry</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.5.2">
+      <h2>Version 1.5.2</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Home screen messages no longer cover the add button — the button slides up out of the way</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.5.1">
+      <h2>Version 1.5.1</h2>
+      <h3>Fixed</h3>
+      <ul>
+        <li>In-app messages now appear as snackbars for a cleaner, more consistent look across the app</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.5.0">
+      <h2>Version 1.5.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Yearly budgets — set annual spending limits alongside monthly and weekly</li>
+        <li>Name your budgets, and see each one's recurrence and reset day right on its Insights card</li>
+        <li>Your plan's budget now shows in the summary box</li>
+        <li>A hint on the Settle Debts screen when Nearest mode needs three or more people</li>
+        <li>A refreshed, branded look for in-app messages</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Google Drive backups no longer create a duplicate folder</li>
+        <li>Editing a transaction on an imported plan no longer shows a false sync conflict</li>
+        <li>The settlement Total is now readable in dark mode</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.4.0">
+      <h2>Version 1.4.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Budgets — set monthly or weekly spending limits for a whole plan or a single category, with progress bars and alerts at 80% and 100% (and pick the day each cycle resets)</li>
+        <li>Reworked Insights tab — a new Overview (spent, income, net, savings rate and change vs last month), budget progress, a spending trend with a month-end projection, and top categories &amp; largest expenses</li>
+        <li>Tap a category or a transaction in Insights to jump straight to it in the list</li>
+        <li>Make Insights yours — reorder or hide cards, with the active filter pinned at the top as you scroll</li>
+        <li>More date-range filters: Last month and Last 3, 6, or 12 months</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Cards now have clearer depth in dark mode</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.3.0">
+      <h2>Version 1.3.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Customizable summary box on the plan screen — tap the pencil to switch between Overview, Settlement (what you're owed / owe), and Your finances; the choice is saved per plan</li>
+        <li>Name your backups your way — use free text plus a {date} tag, with a live filename preview</li>
+        <li>About screen now links to the website and Google Play, and its &quot;What's new&quot; shows the full release history</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Settled-debt rows are now clearly legible in dark mode</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.2.0">
+      <h2>Version 1.2.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Light, dark, and automatic theme — toggle it right from the home screen, saved on your device</li>
+        <li>Refreshed app icon, splash screen, and wordmark</li>
+      </ul>
+    </section>
+    <section class="release" id="v1.1.0">
+      <h2>Version 1.1.0</h2>
+      <h3>New</h3>
+      <ul>
+        <li>Scan receipts with your camera — amounts and descriptions fill in automatically</li>
+        <li>First-run onboarding guide for new users</li>
+        <li>Multi-line transactions with per-line splits</li>
+        <li>Profile photos for shared plan members</li>
+        <li>Offline conflict detection and resolution</li>
+        <li>Backup &amp; restore overhaul with delta preview and export wizard</li>
+        <li>Audit log shows old → new values on every edit</li>
+        <li>Reorder templates within a plan using up/down arrows</li>
+        <li>Contextual empty state hints throughout the app</li>
+        <li>Option to clear local data when signing out</li>
+        <li>Profile photos on settlement rows</li>
+        <li>Clearer add-member button and pending invite visibility</li>
+      </ul>
+      <h3>Fixed</h3>
+      <ul>
+        <li>Improved debt settlement accuracy across devices</li>
+        <li>Archived plans are now fully read-only</li>
+        <li>Weekly recurring templates no longer insert daily</li>
+        <li>Template comments no longer appear on wrong transactions</li>
+      </ul>
+    </section>
+    <!-- changelog:end -->
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="wrap" style="justify-content:center">
+            <span class="copy">© <span id="yr">2026</span> Xpendster</span>
+        </div>
+    </footer>
+    <script src="menu.js"></script>
+    <script>
+        (function () {
+            var buttons = document.querySelectorAll('[data-set-lang]');
+            function apply(lang) {
+                document.documentElement.lang = lang;
+                buttons.forEach(function (b) { b.classList.toggle('active', b.dataset.setLang === lang); });
+                try { localStorage.setItem('xp-lang', lang); } catch (e) {}
+            }
+            buttons.forEach(function (b) {
+                b.addEventListener('click', function () { apply(b.dataset.setLang); });
+            });
+            var saved = 'en';
+            try { saved = localStorage.getItem('xp-lang') || (navigator.language || '').slice(0, 2); } catch (e) {}
+            apply(saved === 'sv' ? 'sv' : 'en');
+        })();
+    </script>
+</body>
+</html>
