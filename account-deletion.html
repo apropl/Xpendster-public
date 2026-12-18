@@ -38,7 +38,7 @@
             <article class="paper">
     <div data-lang="en">
     <h1>Account Deletion — Xpendster</h1>
-    <p class="last-updated"><strong>Last Updated:</strong> 2026-07-02</p>
+    <p class="last-updated"><strong>Last Updated:</strong> 2026-12-19</p>
 
     <p>You can delete your Xpendster account and associated data at any time. This page explains how to do it from within the app, and how to request deletion if you no longer have the app installed.</p>
 
@@ -46,11 +46,11 @@
     <p>The fastest way to delete your account is directly inside Xpendster:</p>
     <ol class="steps">
         <li>Open the <strong>Xpendster</strong> app and sign in.</li>
-        <li>On the Home screen, tap the <strong>profile / account icon</strong> in the top bar.</li>
-        <li>Tap <strong>"Delete account"</strong> at the bottom of the account dialog.</li>
-        <li>Enter your password (email/password accounts) or re-authenticate with Google.</li>
+        <li>On the Home screen, tap your <strong>profile picture</strong> at the top.</li>
+        <li>In <strong>Account settings</strong>, tap <strong>"Delete account"</strong> at the bottom.</li>
+        <li>Confirm it's you: enter your password, or sign in again with Google or Apple.</li>
         <li>Type <strong>DELETE</strong> (all caps) in the confirmation field.</li>
-        <li>Tap <strong>"Delete account"</strong> to confirm. The deletion is immediate.</li>
+        <li>Tap <strong>"Delete account"</strong> to confirm. The deletion is immediate, and your other devices are signed out.</li>
     </ol>
 
     <h2>Request deletion by email</h2>
@@ -65,10 +65,12 @@
     <p>When your account is deleted, the following data is permanently removed:</p>
     <ul>
         <li>Your Firebase Authentication credentials (login/email)</li>
-        <li>All budget plans you created (including transactions, categories, templates, and debt data)</li>
+        <li>Plans where you are the only member, with everything in them (transactions, categories, budgets, goals, templates and debt data)</li>
         <li>Your user profile and preferences stored in the cloud</li>
-        <li>Your push notification token (FCM)</li>
-        <li>Your membership records in any shared plans</li>
+        <li>Your profile picture</li>
+        <li>Your push notification registrations (FCM)</li>
+        <li>Your membership in shared plans: you are removed from them, and they stay with their other members</li>
+        <li>If you used Sign in with Apple, we ask Apple to revoke Xpendster's access</li>
     </ul>
 
     <h2>What may remain after deletion</h2>
@@ -93,7 +95,7 @@
 
     <div data-lang="sv">
     <h1>Radera konto — Xpendster</h1>
-    <p class="last-updated"><strong>Senast uppdaterad:</strong> 2026-07-02</p>
+    <p class="last-updated"><strong>Senast uppdaterad:</strong> 2026-12-19</p>
 
     <p>Du kan radera ditt Xpendster-konto och tillhörande data när som helst. Den här sidan förklarar hur du gör det i appen, och hur du begär radering om du inte längre har appen installerad.</p>
 
@@ -101,11 +103,11 @@
     <p>Det snabbaste sättet att radera ditt konto är direkt i Xpendster:</p>
     <ol class="steps">
         <li>Öppna appen <strong>Xpendster</strong> och logga in.</li>
-        <li>På startskärmen trycker du på <strong>profil-/kontoikonen</strong> i det övre fältet.</li>
-        <li>Tryck på <strong>”Radera konto”</strong> längst ned i kontodialogen.</li>
-        <li>Ange ditt lösenord (konton med e-post/lösenord) eller autentisera på nytt med Google.</li>
+        <li>På startskärmen trycker du på din <strong>profilbild</strong> högst upp.</li>
+        <li>I <strong>Kontoinställningar</strong> trycker du på <strong>”Radera konto”</strong> längst ned.</li>
+        <li>Bekräfta att det är du: ange ditt lösenord, eller logga in igen med Google eller Apple.</li>
         <li>Skriv <strong>DELETE</strong> (endast versaler) i bekräftelsefältet.</li>
-        <li>Tryck på <strong>”Radera konto”</strong> för att bekräfta. Raderingen sker omedelbart.</li>
+        <li>Tryck på <strong>”Radera konto”</strong> för att bekräfta. Raderingen sker omedelbart, och dina andra enheter loggas ut.</li>
     </ol>
 
     <h2>Begär radering via e-post</h2>
@@ -120,10 +122,12 @@
     <p>När ditt konto raderas tas följande data bort permanent:</p>
     <ul>
         <li>Dina inloggningsuppgifter i Firebase Authentication (inloggning/e-post)</li>
-        <li>Alla budgetplaner du har skapat (inklusive transaktioner, kategorier, mallar och skulddata)</li>
+        <li>Planer där du är den enda medlemmen, med allt i dem (transaktioner, kategorier, budgetar, mål, mallar och skulddata)</li>
         <li>Din användarprofil och dina inställningar som lagras i molnet</li>
-        <li>Din token för push-notiser (FCM)</li>
-        <li>Dina medlemskapsposter i eventuella delade planer</li>
+        <li>Din profilbild</li>
+        <li>Dina registreringar för push-notiser (FCM)</li>
+        <li>Ditt medlemskap i delade planer: du tas bort från dem, och de finns kvar hos de andra medlemmarna</li>
+        <li>Om du använde Logga in med Apple ber vi Apple att återkalla Xpendsters åtkomst</li>
     </ul>
 
     <h2>Vad som kan finnas kvar efter radering</h2>
