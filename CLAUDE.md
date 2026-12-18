@@ -51,6 +51,7 @@ If the store assets are regenerated in the app repo, re-copy them here.
 
 - Keep contact email as **`support@xpendster.com`** everywhere (matches the Play Store listing).
 - No analytics, trackers, or third-party scripts — this site collects nothing.
+- Every page links the stylesheet as `styles.css?v=YYYYMMDD`. **When `styles.css` changes, set that date on all five pages** (`index`, `faq`, `changelog`, `privacy-policy`, `account-deletion`). GitHub Pages lets browsers reuse the stylesheet for 10 minutes, so without a new number a visitor can get new HTML with old styles (that happened with the hero chips on 2026-12-18). The changelog script keeps the page's `<head>`, so the link survives a regenerate.
 - Test by opening the HTML files directly in a browser (no server needed). Check both EN and SV, and that footer links resolve.
 
 ## Branching & PR workflow
