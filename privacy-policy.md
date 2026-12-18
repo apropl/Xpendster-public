@@ -1,6 +1,6 @@
 # Privacy Policy for Xpendster
 
-**Last Updated:** 2026-11-03
+**Last Updated:** 2026-12-19
 
 ## Introduction
 
@@ -10,13 +10,15 @@ Xpendster ("we," "our," or "us") is committed to protecting your privacy. This P
 
 ### 1. Account Information
 - **Email Address**: Collected when you create an account using email/password, Google Sign-In or Sign in with Apple. If you choose Apple's "Hide My Email", we receive a private relay address from Apple instead of your own.
+- **Name and profile picture**: The name you give, and a profile picture if you add one (or the one from your Google account)
 - **User ID**: A unique identifier (Firebase UID) assigned to your account
 - **Authentication Data**: Information required for account authentication and security
 
 ### 2. Financial and Budget Data
 - **Plans**: Budget plans you create or join
 - **Transactions**: Income, expenses, and financial transactions you record
-- **People**: Names and information about people in your plans
+- **People**: Names and information about people in your plans, and a picture of a person if you add one
+- **Budgets and savings goals**: Expected income, spending limits and goals you set
 - **Categories**: Transaction categories you create
 - **Templates**: Recurring transaction templates
 - **Debt Accounts**: Debt tracking information
@@ -32,7 +34,7 @@ Xpendster ("we," "our," or "us") is committed to protecting your privacy. This P
 ### 4. Plan Sharing Data
 - **Members**: Information about users who share plans with you
 - **Invitations**: Invite codes and QR codes for plan sharing
-- **Roles**: Your role in shared plans (owner, contributor, read-only)
+- **Roles**: Your role in shared plans (owner, administrator, contributor, read-only)
 - **Person Mappings**: Which person in a plan you represent
 
 ### 5. Technical Information
@@ -84,6 +86,9 @@ We use the following third-party services that may collect information:
 - **Firebase Cloud Messaging (FCM)**: Sends push notifications
   - Privacy Policy: https://firebase.google.com/support/privacy
   - Collects FCM tokens to deliver notifications
+- **Cloud Storage for Firebase**: Stores profile pictures and pictures of people, if you add them
+  - Privacy Policy: https://firebase.google.com/support/privacy
+  - Your profile picture is removed when you remove it or delete your account; a picture of a person belongs to the plan and is removed when the person is deleted or the picture is replaced
 
 ### 2. Google Sign-In
 - Lets you sign in with your Google Account. Google shares your email address and basic profile information (name and profile picture) with your consent.
@@ -96,8 +101,9 @@ We use the following third-party services that may collect information:
 
 ### 4. Other Libraries
 - **Coil**: Image loading library (no data collection)
-- **ZXing**: QR code scanning library (no data collection)
-- **MPAndroidChart**: Chart rendering library (no data collection)
+- **ZXing**: Creates QR codes for invitations (no data collection)
+- **Google ML Kit** (phone apps): Reads receipts and QR codes on your device; the images are not sent to us. Google may collect technical usage data: https://developers.google.com/ml-kit/terms
+- **Vico**: Chart rendering library (no data collection)
 - **Room Database**: Local database (no external data collection)
 
 ## Data Storage and Security
@@ -121,7 +127,8 @@ We use the following third-party services that may collect information:
 
 ### Plan Sharing
 - When you share a plan with other users, they can see:
-  - Plan data (transactions, people, categories)
+  - Plan data (transactions, people, categories, budgets, goals and comments)
+  - Your name and profile picture, but not your email address
   - Your role and person mapping in the plan
   - Audit logs of actions you take in the plan
 - You control who has access to your shared plans through invitations

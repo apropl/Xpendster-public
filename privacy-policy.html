@@ -38,7 +38,7 @@
             <article class="paper">
     <div data-lang="en">
     <h1>Privacy Policy for Xpendster</h1>
-    <p class="last-updated"><strong>Last Updated:</strong> 2026-11-03</p>
+    <p class="last-updated"><strong>Last Updated:</strong> 2026-12-19</p>
 
     <h2>Introduction</h2>
     <p>Xpendster ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use Xpendster on Android, iPhone or the web (together, the "App"). Please read this Privacy Policy carefully. By using the App, you agree to the collection and use of information in accordance with this policy.</p>
@@ -48,6 +48,7 @@
     <h3>1. Account Information</h3>
     <ul>
         <li><strong>Email Address</strong>: Collected when you create an account using email/password, Google Sign-In or Sign in with Apple. If you choose Apple's "Hide My Email", we receive a private relay address from Apple instead of your own.</li>
+        <li><strong>Name and profile picture</strong>: The name you give, and a profile picture if you add one (or the one from your Google account)</li>
         <li><strong>User ID</strong>: A unique identifier (Firebase UID) assigned to your account</li>
         <li><strong>Authentication Data</strong>: Information required for account authentication and security</li>
     </ul>
@@ -56,7 +57,8 @@
     <ul>
         <li><strong>Plans</strong>: Budget plans you create or join</li>
         <li><strong>Transactions</strong>: Income, expenses, and financial transactions you record</li>
-        <li><strong>People</strong>: Names and information about people in your plans</li>
+        <li><strong>People</strong>: Names and information about people in your plans, and a picture of a person if you add one</li>
+        <li><strong>Budgets and savings goals</strong>: Expected income, spending limits and goals you set</li>
         <li><strong>Categories</strong>: Transaction categories you create</li>
         <li><strong>Templates</strong>: Recurring transaction templates</li>
         <li><strong>Debt Accounts</strong>: Debt tracking information</li>
@@ -76,7 +78,7 @@
     <ul>
         <li><strong>Members</strong>: Information about users who share plans with you</li>
         <li><strong>Invitations</strong>: Invite codes and QR codes for plan sharing</li>
-        <li><strong>Roles</strong>: Your role in shared plans (owner, contributor, read-only)</li>
+        <li><strong>Roles</strong>: Your role in shared plans (owner, administrator, contributor, read-only)</li>
         <li><strong>Person Mappings</strong>: Which person in a plan you represent</li>
     </ul>
 
@@ -149,6 +151,12 @@
                 <li>Collects FCM tokens to deliver notifications</li>
             </ul>
         </li>
+        <li><strong>Cloud Storage for Firebase</strong>: Stores profile pictures and pictures of people, if you add them
+            <ul>
+                <li>Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                <li>Your profile picture is removed when you remove it or delete your account; a picture of a person belongs to the plan and is removed when the person is deleted or the picture is replaced</li>
+            </ul>
+        </li>
     </ul>
 
     <h3>2. Google Sign-In</h3>
@@ -170,8 +178,9 @@
     <h3>4. Other Libraries</h3>
     <ul>
         <li><strong>Coil</strong>: Image loading library (no data collection)</li>
-        <li><strong>ZXing</strong>: QR code scanning library (no data collection)</li>
-        <li><strong>MPAndroidChart</strong>: Chart rendering library (no data collection)</li>
+        <li><strong>ZXing</strong>: Creates QR codes for invitations (no data collection)</li>
+        <li><strong>Google ML Kit</strong> (phone apps): Reads receipts and QR codes on your device; the images are not sent to us. Google may collect technical usage data: <a href="https://developers.google.com/ml-kit/terms" target="_blank">https://developers.google.com/ml-kit/terms</a></li>
+        <li><strong>Vico</strong>: Chart rendering library (no data collection)</li>
         <li><strong>Room Database</strong>: Local database (no external data collection)</li>
     </ul>
 
@@ -204,7 +213,8 @@
     <ul>
         <li>When you share a plan with other users, they can see:
             <ul>
-                <li>Plan data (transactions, people, categories)</li>
+                <li>Plan data (transactions, people, categories, budgets, goals and comments)</li>
+                <li>Your name and profile picture, but not your email address</li>
                 <li>Your role and person mapping in the plan</li>
                 <li>Audit logs of actions you take in the plan</li>
             </ul>
@@ -336,7 +346,7 @@
 
     <div data-lang="sv">
     <h1>Integritetspolicy för Xpendster</h1>
-    <p class="last-updated"><strong>Senast uppdaterad:</strong> 2026-11-03</p>
+    <p class="last-updated"><strong>Senast uppdaterad:</strong> 2026-12-19</p>
 
     <h2>Introduktion</h2>
     <p>Xpendster ("vi", "vår" eller "oss") är måna om att skydda din integritet. Denna integritetspolicy förklarar hur vi samlar in, använder, lämnar ut och skyddar din information när du använder Xpendster på Android, iPhone eller webben (tillsammans "Appen"). Läs denna integritetspolicy noggrant. Genom att använda Appen godkänner du insamling och användning av information i enlighet med denna policy.</p>
@@ -346,6 +356,7 @@
     <h3>1. Kontoinformation</h3>
     <ul>
         <li><strong>E-postadress</strong>: Samlas in när du skapar ett konto med e-post/lösenord, Google-inloggning eller Logga in med Apple. Om du väljer Apples "Dölj min e-postadress" får vi en privat vidarebefordringsadress från Apple i stället för din egen.</li>
+        <li><strong>Namn och profilbild</strong>: Namnet du anger, och en profilbild om du lägger till en (eller den från ditt Google-konto)</li>
         <li><strong>Användar-ID</strong>: En unik identifierare (Firebase UID) som kopplas till ditt konto</li>
         <li><strong>Autentiseringsdata</strong>: Information som krävs för kontoautentisering och säkerhet</li>
     </ul>
@@ -354,7 +365,8 @@
     <ul>
         <li><strong>Planer</strong>: Budgetplaner som du skapar eller går med i</li>
         <li><strong>Transaktioner</strong>: Inkomster, utgifter och ekonomiska transaktioner som du registrerar</li>
-        <li><strong>Personer</strong>: Namn och information om personer i dina planer</li>
+        <li><strong>Personer</strong>: Namn och information om personer i dina planer, och en bild på en person om du lägger till en</li>
+        <li><strong>Budgetar och sparmål</strong>: Förväntad inkomst, utgiftsgränser och mål som du anger</li>
         <li><strong>Kategorier</strong>: Transaktionskategorier som du skapar</li>
         <li><strong>Mallar</strong>: Mallar för återkommande transaktioner</li>
         <li><strong>Skuldkonton</strong>: Information för skuldbevakning</li>
@@ -374,7 +386,7 @@
     <ul>
         <li><strong>Medlemmar</strong>: Information om användare som delar planer med dig</li>
         <li><strong>Inbjudningar</strong>: Inbjudningskoder och QR-koder för plandelning</li>
-        <li><strong>Roller</strong>: Din roll i delade planer (ägare, bidragsgivare, skrivskyddad)</li>
+        <li><strong>Roller</strong>: Din roll i delade planer (ägare, administratör, bidragsgivare, skrivskyddad)</li>
         <li><strong>Personkopplingar</strong>: Vilken person i en plan som du representerar</li>
     </ul>
 
@@ -447,6 +459,12 @@
                 <li>Samlar in FCM-tokens för att leverera aviseringar</li>
             </ul>
         </li>
+        <li><strong>Cloud Storage for Firebase</strong>: Lagrar profilbilder och bilder på personer, om du lägger till dem
+            <ul>
+                <li>Integritetspolicy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></li>
+                <li>Din profilbild tas bort när du tar bort den eller raderar ditt konto; en bild på en person hör till planen och tas bort när personen raderas eller bilden byts ut</li>
+            </ul>
+        </li>
     </ul>
 
     <h3>2. Google-inloggning</h3>
@@ -468,8 +486,9 @@
     <h3>4. Övriga bibliotek</h3>
     <ul>
         <li><strong>Coil</strong>: Bibliotek för bildladdning (ingen datainsamling)</li>
-        <li><strong>ZXing</strong>: Bibliotek för QR-kodsskanning (ingen datainsamling)</li>
-        <li><strong>MPAndroidChart</strong>: Bibliotek för diagram (ingen datainsamling)</li>
+        <li><strong>ZXing</strong>: Skapar QR-koder för inbjudningar (ingen datainsamling)</li>
+        <li><strong>Google ML Kit</strong> (mobilapparna): Läser kvitton och QR-koder på din enhet; bilderna skickas inte till oss. Google kan samla in teknisk användningsdata: <a href="https://developers.google.com/ml-kit/terms" target="_blank">https://developers.google.com/ml-kit/terms</a></li>
+        <li><strong>Vico</strong>: Bibliotek för diagram (ingen datainsamling)</li>
         <li><strong>Room Database</strong>: Lokal databas (ingen extern datainsamling)</li>
     </ul>
 
@@ -502,7 +521,8 @@
     <ul>
         <li>När du delar en plan med andra användare kan de se:
             <ul>
-                <li>Plandata (transaktioner, personer, kategorier)</li>
+                <li>Plandata (transaktioner, personer, kategorier, budgetar, mål och kommentarer)</li>
+                <li>Ditt namn och din profilbild, men inte din e-postadress</li>
                 <li>Din roll och personkoppling i planen</li>
                 <li>Ändringsloggar över åtgärder du utför i planen</li>
             </ul>
