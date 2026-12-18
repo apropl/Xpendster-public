@@ -236,3 +236,9 @@ html[lang="en"] span[data-lang="en"], html[lang="sv"] span[data-lang="sv"] { dis
     .legal .paper ol, .legal .paper ul { padding-left: 20px; }
     .legal .steps { padding-left: 24px; }
 }
+
+/* Changelog (changelog.html, generated from the app's ui/release-notes.json) */
+.legal .changelog .release + .release { border-top: 1px solid #E3E8F0; margin-top: 28px; }
+.legal .changelog .release h2 { margin-top: 28px; }
+.legal .changelog .release h3 { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: #6B7688; margin: 14px 0 6px; }
+.legal .changelog .release ul { margin-top: 0; }
