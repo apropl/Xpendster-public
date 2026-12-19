@@ -44,6 +44,7 @@ Images live in `assets/` and are **copied from the app repo** (`../Xpendster/sto
 - `feature-graphic.png` ← `store-assets/feature_graphic_1024x500.png` (hero banner + social `og:image`)
 - `icon-512.png` ← `store-assets/store_icon_512.png` (favicon + logo)
 - `phone_1..6.png` ← `store-assets/phone/phone_1..6.png` (screenshot gallery)
+- `web_1.png` / `web_dark_1.png`: the web app at 1440×900 in light and dark (2200×1375), shown in a browser frame under the gallery and switched by its Light/Dark buttons. Taken from a local production web build used offline with the store demo data restored from a backup (see the app repo's `store-assets` skill).
 
 If the store assets are regenerated in the app repo, re-copy them here.
 
@@ -51,7 +52,7 @@ If the store assets are regenerated in the app repo, re-copy them here.
 
 - Keep contact email as **`support@xpendster.com`** everywhere (matches the Play Store listing).
 - No analytics, trackers, or third-party scripts — this site collects nothing.
-- Every page links the stylesheet as `styles.css?v=YYYYMMDD`. **When `styles.css` changes, set that date on all five pages** (`index`, `faq`, `changelog`, `privacy-policy`, `account-deletion`). GitHub Pages lets browsers reuse the stylesheet for 10 minutes, so without a new number a visitor can get new HTML with old styles (that happened with the hero chips on 2026-12-18). The changelog script keeps the page's `<head>`, so the link survives a regenerate.
+- Every page links the stylesheet as `styles.css?v=YYYYMMDD`. **When `styles.css` changes, set that date on all five pages** (a second change the same day adds `-2`, `-3`) (`index`, `faq`, `changelog`, `privacy-policy`, `account-deletion`). GitHub Pages lets browsers reuse the stylesheet for 10 minutes, so without a new number a visitor can get new HTML with old styles (that happened with the hero chips on 2026-12-18). The changelog script keeps the page's `<head>`, so the link survives a regenerate.
 - Test by opening the HTML files directly in a browser (no server needed). Check both EN and SV, and that footer links resolve.
 
 ## Branching & PR workflow

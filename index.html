@@ -19,7 +19,7 @@
     <meta name="twitter:description" content="Split expenses, settle up in the fewest transfers, and share plans with friends.">
     <meta name="twitter:image" content="https://xpendster.com/assets/feature-graphic.png">
 
-    <link rel="stylesheet" href="styles.css?v=20261219">
+    <link rel="stylesheet" href="styles.css?v=20261219-2">
 </head>
 <body>
     <header class="topbar">
@@ -177,6 +177,15 @@
                 </div>
                 <button class="car-btn next" type="button" aria-label="Next screenshots">&rsaquo;</button>
             </div>
+            <div class="wrap web-shot">
+                <figure class="browser">
+                    <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span><div class="browser-url">app.xpendster.com</div></div>
+                    <img id="web-shot" src="assets/web_1.png" width="2200" height="1375" loading="lazy"
+                         alt="The Xpendster web app on a wide screen: plans and pinned budgets on the left, insights in the middle, balances and the settlement preview on the right">
+                </figure>
+                <p class="web-shot-note" data-lang="en">The same app in your browser, at <a href="https://app.xpendster.com">app.xpendster.com</a></p>
+                <p class="web-shot-note" data-lang="sv">Samma app i webbläsaren, på <a href="https://app.xpendster.com">app.xpendster.com</a></p>
+            </div>
         </section>
     </main>
 
@@ -260,7 +269,7 @@
             }
 
             Array.prototype.slice.call(document.querySelectorAll('.carousel')).forEach(initCarousel);
-            setupLightbox(Array.prototype.slice.call(document.querySelectorAll('.shots-track img')));
+            setupLightbox(Array.prototype.slice.call(document.querySelectorAll('.shots-track img, #web-shot')));
 
             /* ---- Screenshot theme toggle: swap all shots between light/dark in place, keeping
                the carousel scroll position. Choice persists across visits. ---- */
@@ -268,6 +277,7 @@
                 var group = document.getElementById('shot-theme');
                 if (!group) return;
                 var shotImgs = Array.prototype.slice.call(document.querySelectorAll('.shots-track img'));
+                var webShot = document.getElementById('web-shot');
                 var shotScroll = group.closest('section').querySelector('.shots');
                 var btns = Array.prototype.slice.call(group.querySelectorAll('button'));
                 function applyTheme(theme) {
@@ -276,6 +286,7 @@
                         var n = im.getAttribute('data-shot');
                         im.src = theme === 'dark' ? 'assets/phone_dark_' + n + '.png' : 'assets/phone_' + n + '.png';
                     });
+                    if (webShot) webShot.src = theme === 'dark' ? 'assets/web_dark_1.png' : 'assets/web_1.png';
                     if (shotScroll) shotScroll.scrollLeft = left;        // restore position
                     btns.forEach(function (b) { b.classList.toggle('active', b.dataset.shotTheme === theme); });
                     try { localStorage.setItem('xp-shot-theme', theme); } catch (e) {}

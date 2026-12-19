@@ -251,3 +251,15 @@ html[lang="en"] span[data-lang="en"], html[lang="sv"] span[data-lang="sv"] { dis
 .legal .changelog .release h3 { font-size: 14px; text-transform: uppercase; letter-spacing: .04em; color: #6B7688; margin: 14px 0 6px; }
 .legal .changelog .release h4 { font-size: 15px; font-weight: 600; color: #33405A; margin: 10px 0 4px; }
 .legal .changelog .release ul { margin-top: 0; }
+
+/* Wide web-app screenshot under the phone carousel, in a plain browser window. */
+.web-shot { max-width: 1120px; margin-top: 44px; text-align: center; }
+.browser { margin: 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: var(--navy-2);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45); }
+.browser-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; background: var(--surface); border-bottom: 1px solid var(--border); }
+.browser-bar span { width: 11px; height: 11px; border-radius: 50%; background: #3A4356; }
+.browser-url { flex: 1; max-width: 360px; margin: 0 auto; padding: 4px 12px; border-radius: 999px; background: var(--navy);
+    color: var(--muted); font-size: 12px; line-height: 1.4; }
+.browser img { display: block; width: 100%; height: auto; cursor: zoom-in; }
+.web-shot-note { margin: 14px 0 0; color: var(--muted); font-size: 14px; }
+@media (max-width: 600px) { .browser-bar { padding: 8px 10px; } .browser-bar span { width: 8px; height: 8px; } .browser-url { font-size: 11px; } }
