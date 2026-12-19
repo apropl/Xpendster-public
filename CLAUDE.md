@@ -41,7 +41,7 @@ The landing page and page chrome are **dark** (navy); long-form legal pages rend
 ## Assets
 
 Images live in `assets/` and are **copied from the app repo** (`../Xpendster/store-assets/`), not generated here:
-- `feature-graphic.png` ← `store-assets/feature_graphic_1024x500.png` (hero banner + social `og:image`)
+- `feature-graphic.png` ← `store-assets/feature_graphic_1024x500.png` (the link preview image, `og:image` and `twitter:image`)
 - `icon-512.png` ← `store-assets/store_icon_512.png` (favicon + logo)
 - `phone_1..6.png` ← `store-assets/phone/phone_1..6.png` (screenshot gallery)
 - `web_1.png` / `web_dark_1.png`: the web app at 1440×900 in light and dark (2200×1375), shown in a browser frame under the gallery and switched by its Light/Dark buttons. Taken from a local production web build used offline with the store demo data restored from a backup (see the app repo's `store-assets` skill).
