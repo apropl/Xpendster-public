@@ -1,6 +1,6 @@
 # Privacy Policy for Xpendster
 
-**Last Updated:** 2027-01-01
+**Last Updated:** 2027-01-02
 
 ## Introduction
 
