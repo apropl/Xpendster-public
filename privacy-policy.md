@@ -100,7 +100,7 @@ We use the following third-party services that may collect information:
 - Privacy Policy: https://www.apple.com/legal/privacy/
 
 ### 4. Exchange rates (Frankfurter)
-- When you add an expense in another currency, the app fetches that day's exchange rate from Frankfurter (https://frankfurter.dev). Only the two currencies and the date are sent. Like any website, Frankfurter sees your IP address; it says it keeps no request logs.
+- When you add an expense or settle a debt in another currency, the app fetches that day's exchange rate from Frankfurter (https://frankfurter.dev). Only the two currencies and the date are sent. Like any website, Frankfurter sees your IP address; it says it keeps no request logs.
 
 ### 5. Other Libraries
 - **Coil**: Image loading library (no data collection)
