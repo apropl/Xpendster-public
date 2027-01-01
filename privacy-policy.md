@@ -1,6 +1,6 @@
 # Privacy Policy for Xpendster
 
-**Last Updated:** 2026-12-19
+**Last Updated:** 2027-01-01
 
 ## Introduction
 
@@ -99,7 +99,10 @@ We use the following third-party services that may collect information:
 - When you remove Apple as a way to sign in, or delete your account, we ask Apple to revoke Xpendster's access, so Xpendster also disappears from Sign in with Apple in your Apple Account settings.
 - Privacy Policy: https://www.apple.com/legal/privacy/
 
-### 4. Other Libraries
+### 4. Exchange rates (Frankfurter)
+- When you add an expense in another currency, the app fetches that day's exchange rate from Frankfurter (https://frankfurter.dev). Only the two currencies and the date are sent. Like any website, Frankfurter sees your IP address; it says it keeps no request logs.
+
+### 5. Other Libraries
 - **Coil**: Image loading library (no data collection)
 - **ZXing**: Creates QR codes for invitations (no data collection)
 - **Google ML Kit** (phone apps): Reads receipts and QR codes on your device; the images are not sent to us. Google may collect technical usage data: https://developers.google.com/ml-kit/terms
